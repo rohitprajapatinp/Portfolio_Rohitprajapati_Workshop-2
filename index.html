@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-bar">
+        <h1>My Portfolio</h1>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact-me">Contact me</a></li>
+          </ul>
+          <button
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+            id="menu-button"
+          >
+            ☰
+          </button>
+        </nav>
+      </div>
+
+      <section id="home" class="hero-section">
+        <video autoplay loop muted id="video-background">
+          <source src="videos/flame.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div class="hero-info">
+          <h2 class="hero-text">Hi! I'm Rohit!</h2>
+          <p>Beginner Front-End-Developer</p>
+          <img src="images/pfp.jpg" class="hero-img" alt="pfp-img" />
+        </div>
+      </section>
+    </header>
+
+    <!-- About-Me -->
+    <section id="about">
+      <h2>About-Me</h2>
+      <p>
+        Hi! I’m Rohit, a passionate front-end developer who loves creating
+        interactive and beautiful web experiences. I enjoy turning ideas into
+        responsive websites and learning new technologies every day.
+      </p>
+
+      <h3>My Educational Qualification</h3>
+      <table class="table-data">
+        <tr>
+          <th>Educational Qualification</th>
+          <th>School/University Name</th>
+          <th>GPA</th>
+        </tr>
+        <tr>
+          <td>School</td>
+          <td>Nobel Academy</td>
+          <td>3.75</td>
+        </tr>
+        <tr>
+          <td>Higher Secondary Education</td>
+          <td>Herald International College</td>
+          <td>3.2</td>
+        </tr>
+        <tr>
+          <td>Bachelors Degree</td>
+          <td>Herald College Kathmandu</td>
+          <td>3.2</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- My-Skills -->
+    <section id="skills">
+      <h2>My-Skills</h2>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>MongoDB</li>
+        <li>Postman</li>
+        <li>Node.js</li>
+        <li>Unity</li>
+      </ul>
+    </section>
+
+    <!-- My-Projects -->
+    <section id="projects">
+      <h2>My-Projects</h2>
+      <div class="project-list">
+        <div class="project-item">
+          <h3>Weather App</h3>
+          <p>
+            A simple weather app using HTML, CSS & JavaScript that fetches the
+            weather data through OpenWeatherMap API and stores the weather data
+            into the database.
+          </p>
+        </div>
+        <div class="project-item">
+          <h3>Caesar Cipher</h3>
+          <p>Encrypting and decrypting text using Python.</p>
+        </div>
+        <div class="project-item">
+          <h3>Tic-Tac-Toe</h3>
+          <p>A basic Python game using Python.</p>
+        </div>
+        <div class="project-item">
+          <h3>To-Do List</h3>
+          <p>CRUD operations using MongoDB and Postman.</p>
+        </div>
+        <div class="project-item">
+          <h3>The Floor is Lava</h3>
+          <p>A beginner 3D game made in Unity.</p>
+        </div>
+        <div class="project-item">
+          <h3>Banking System</h3>
+          <p>
+            Simple banking system made in Java with functionalities like deposit
+            and withdraw.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact-Me -->
+    <section id="contact-me">
+      <h2>Contact Me</h2>
+      <form class="contact-form" id="contact-form">
+        <label for="name">Name:-</label>
+        <input
+          id="name"
+          name="name"
+          type="text"
+          placeholder="Enter your full name"
+          required
+        />
+
+        <label for="email">E-mail:-</label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          placeholder="Enter your email"
+          required
+        />
+
+        <label for="message">Message:-</label>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Enter your message"
+          required
+        ></textarea>
+
+        <button type="submit">Submit</button>
+        <p id="form-msg" class="form-msg"></p>
+      </form>
+    </section>
+
+    <footer>
+      <p>@Copyright 2025 Rohit Prajapati. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
